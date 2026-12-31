@@ -1,6 +1,6 @@
 {
 	"name": "libsesame3bt-server",
-	"version": "0.60.0-dev",
+	"version": "0.60.0",
 	"description": "Bluetooth LE server (peripheral) for CANDY HOUSE SESAME Remote.",
 	"license": "MIT",
 	"frameworks": [
@@ -21,11 +21,11 @@
 			"library.json"
 		]
 	},
-	"product_dependencies": {
+	"dependencies": {
 		"h2zero/NimBLE-Arduino": "~2.6.1",
 		"libsesame3bt-core": "https://github.com/homy-newfs8/libsesame3bt-core#v0.60.0"
 	},
-	"dependencies": {
+	"develop_dependencies": {
 		"h2zero/NimBLE-Arduino": "~2.6.1",
 		"libsesame3bt-core": "../libsesame3-core"
 	}
