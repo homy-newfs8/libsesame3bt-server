@@ -1,6 +1,6 @@
 {
 	"name": "libsesame3bt-server",
-	"version": "0.60.0-dev",
+	"version": "0.60.0",
 	"description": "Bluetooth LE server (peripheral) for CANDY HOUSE SESAME Remote.",
 	"license": "MIT",
 	"frameworks": [
@@ -9,11 +9,11 @@
 	],
 	"platforms": "espressif32",
 	"build": {
-		"srcDir": "lib/libsesame3bt-server"
+		"srcDir": "lib/libsesame3bt-server/src"
 	},
 	"export": {
 		"include": [
-			"lib/libsesame3bt-server",
+			"lib/libsesame3bt-server/src",
 			"example",
 			"README.md",
 			"CHANGELOG.md",
