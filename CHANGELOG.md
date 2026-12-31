@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.60.0] 2026-12-31
+- libsesame3bt-server is now available as a component for both PlatformIO (pioarduino) and ESP-IDF.
+- Stability improvements.
+- Breaking change (libsesamebt-core related)
+	- The compiler flag `USE_FRAMEWORK_MBEDTLS_CMAC` has been removed. It is no longer necessary to specify this flag in environments where MBEDTLS CMAC is already included.
+	- If you are using an environment where MBEDTLS is available but CMAC is not included, please specify the compiler option `-DUSE_BUNDLED_MBEDTLS_CMAC`.
+
 ## [0.50.0] 2026-08-23
 - Bump libsesame3bt-core version to v0.50.0
 
