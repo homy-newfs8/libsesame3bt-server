@@ -1,7 +1,7 @@
-version: "0.50.0"
+version: "0.60.0"
 dependencies:
   "h2zero/esp-nimble-cpp":
-    version: "2.5.0"
+    version: "~2.6.1"
     require: public
   "libsesame3bt-core":
     version: idftest
